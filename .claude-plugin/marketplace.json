@@ -1,0 +1,36 @@
+{
+  "name": "nancy-and-the-algarve",
+  "owner": {
+    "name": "Nancy & the Algarve",
+    "url": "https://nancyandthealgarve.com"
+  },
+  "metadata": {
+    "description": "Claude plugins by Nancy & the Algarve, holiday-rental managers in Albufeira, Portugal."
+  },
+  "plugins": [
+    {
+      "name": "alojamento-local-portugal",
+      "source": "./",
+      "description": "Practical know-how for running a holiday rental (Alojamento Local) in Portugal: AL registration, SIBA guest reporting, tourist tax, invoicing and VAT, revenue estimates, guest experience and Airbnb listings. Written by Nancy & the Algarve, a property manager in Albufeira.",
+      "version": "0.1.1",
+      "author": {
+        "name": "Nancy & the Algarve (Essência Triunfante – Unipessoal Lda)",
+        "url": "https://nancyandthealgarve.com"
+      },
+      "homepage": "https://nancyandthealgarve.com",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "alojamento local",
+        "portugal",
+        "algarve",
+        "airbnb",
+        "holiday rental",
+        "vacation rental",
+        "siba",
+        "taxa turistica",
+        "short-term rental"
+      ],
+      "category": "business"
+    }
+  ]
+}
