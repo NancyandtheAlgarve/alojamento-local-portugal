@@ -1,6 +1,6 @@
 {
   "name": "alojamento-local-portugal",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Practical know-how for running a holiday rental (Alojamento Local) in Portugal: AL registration, SIBA guest reporting, tourist tax, invoicing and VAT, revenue estimates, guest experience and Airbnb listings. Written by Nancy & the Algarve, a property manager in Albufeira.",
   "author": {
     "name": "Nancy & the Algarve (Essência Triunfante – Unipessoal Lda)",
@@ -19,5 +19,9 @@
     "taxa turistica",
     "short-term rental"
   ],
-  "repository": "https://github.com/NancyandtheAlgarve/alojamento-local-portugal"
+  "repository": "https://github.com/NancyandtheAlgarve/alojamento-local-portugal",
+  "displayName": "Alojamento Local Portugal – by Nancy & the Algarve",
+  "privacyPolicyUrl": "https://github.com/NancyandtheAlgarve/alojamento-local-portugal/blob/main/PRIVACY.md",
+  "supportUrl": "https://wa.me/351924927961",
+  "documentationUrl": "https://github.com/NancyandtheAlgarve/alojamento-local-portugal#readme"
 }
