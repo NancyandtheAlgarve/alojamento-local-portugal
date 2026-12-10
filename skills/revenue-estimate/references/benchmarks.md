@@ -25,30 +25,30 @@ Notes
 - Four summer weeks of own use cost roughly €7,500 of revenue on a T2; four winter weeks roughly €2,000.
 
 
-## T3 apartments and T3+ townhouse with pool (2026)
+## T3 apartment and T3+ townhouse with pool (2026)
 
-Also actual, realised results (not projections) of professionally managed properties in Albufeira, listed on Airbnb, **rounded to the nearest €50**. Figures are gross booking revenue per month as recorded; the properties are deliberately not named.
+Also actual, realised results (not projections) of professionally managed properties in Albufeira, listed on Airbnb. Like the T1/T2 table: net revenue per month after the Airbnb guest cleaning fee (€149 per stay for 3 bedrooms, €169 for 4 bedrooms), **rounded to the nearest €50**. The properties are deliberately not named.
 
 - **T3 apartment**: 3-bedroom apartment (up to 6–7 guests).
-- **T3+ townhouse with private pool**: one townhouse (4 bedrooms, up to 8–9 guests).
+- **T3+ townhouse with private pool**: 4 bedrooms, up to 8–9 guests.
 
 | Month | T3 apartment | T3+ townhouse with pool |
 |---|---|---|
-| January | €350 | €0 |
-| February | €300 | €0 |
-| March | €1,250 | €300 |
-| April | €1,400 | €0 |
-| May | €2,250 | €6,150 |
-| June | €5,300 | €8,950 |
-| July | €9,350 | €16,650 |
-| August | €9,750 | €18,900 |
-| September | €1,800 | €12,000 |
-| October | €1,650 | €6,900 |
-| November | €300 | €350 |
-| December | €100 | €2,100 |
-| **Year** | **≈ €33,800** | **≈ €72,300** |
+| January | €250 | €0 |
+| February | €250 | €0 |
+| March | €1,100 | €150 |
+| April | €1,100 | €0 |
+| May | €1,950 | €5,600 |
+| June | €4,850 | €8,250 |
+| July | €8,750 | €15,450 |
+| August | €9,050 | €17,750 |
+| September | €1,550 | €10,800 |
+| October | €1,550 | €6,250 |
+| November | €250 | €200 |
+| December | €50 | €1,950 |
+| **Year** | **≈ €30,700** | **≈ €66,400** |
 
 Notes
-- Includes some low-priced stays by friends/family and long winter stays (1–3 months), as happens in real life; pure holiday letting can be somewhat higher in winter and lower in occupancy.
+- Includes some low-priced stays by friends/family and long winter stays (1–3 months), as happens in real life.
 - The townhouse earns roughly 2× a T3 apartment, almost half of it in July–August.
 - December figures are bookings known on 10 December 2026.
