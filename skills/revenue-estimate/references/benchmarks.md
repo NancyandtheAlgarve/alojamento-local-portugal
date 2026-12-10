@@ -27,12 +27,12 @@ Notes
 
 ## T3 apartments and T3+ townhouse with pool (2026)
 
-Also actual, realised results (not projections) of professionally managed properties in Albufeira, listed on Airbnb, **rounded to the nearest €50**. Figures are gross booking revenue per month as recorded; the apartments are deliberately not named.
+Also actual, realised results (not projections) of professionally managed properties in Albufeira, listed on Airbnb, **rounded to the nearest €50**. Figures are gross booking revenue per month as recorded; the properties are deliberately not named.
 
-- **T3 apartment**: average of three comparable 3-bedroom apartments (up to 6–7 guests).
+- **T3 apartment**: 3-bedroom apartment (up to 6–7 guests).
 - **T3+ townhouse with private pool**: one townhouse (4 bedrooms, up to 8–9 guests).
 
-| Month | T3 apartment (average of 3) | T3+ townhouse with pool |
+| Month | T3 apartment | T3+ townhouse with pool |
 |---|---|---|
 | January | €350 | €0 |
 | February | €300 | €0 |
