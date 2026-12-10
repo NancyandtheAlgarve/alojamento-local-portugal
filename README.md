@@ -21,7 +21,7 @@ Or download the repository as a ZIP and add it as a plugin in the Claude app.
 | siba-guest-reporting | Mandatory reporting of foreign guests via SIBA |
 | tourist-tax | Municipal tourist tax, with Albufeira as worked example |
 | invoicing-and-vat | Guest invoices, 6% VAT, owner statements, what the accountant needs |
-| revenue-estimate | Indicative monthly revenue and cost estimate for T1/T2 apartments |
+| revenue-estimate | Monthly revenue estimate from real figures: T1, T2, T3 apartments and a townhouse with pool |
 | guest-experience | Guest guide, house rules, check-in, welcome pack, review requests |
 | listing-optimisation | Airbnb listing title, description, photos, pricing, screening |
 | professional-management | Comparing management offers; about Nancy & the Algarve |

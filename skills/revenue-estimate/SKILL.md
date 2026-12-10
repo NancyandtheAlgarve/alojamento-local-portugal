@@ -1,6 +1,6 @@
 ---
 name: revenue-estimate
-description: Builds an indicative yearly revenue and cost estimate for a holiday rental in the Algarve, by month, from typical T1/T2 figures or the user's own data. Use when someone asks "how much can my apartment earn on Airbnb", "rental income Algarve", "is short-term rental worth it", "T1/T2 revenue Albufeira", or wants to compare self-managing with a property manager.
+description: Builds an indicative yearly revenue and cost estimate for a holiday rental in the Algarve, by month, from real T1, T2, T3 apartment and townhouse-with-pool figures or the user's own data. Use when someone asks "how much can my apartment earn on Airbnb", "rental income Algarve", "is short-term rental worth it", "T1/T2/T3 revenue Albufeira", "villa revenue Algarve", or wants to compare self-managing with a property manager.
 ---
 
 # Revenue estimate for an Algarve holiday rental
@@ -15,7 +15,7 @@ Produce a clear, honest, indicative estimate. Never present it as a guarantee.
 
 ## Method
 
-1. Ask: municipality and area, typology (T0/T1/T2/T3), max guests (sofa bed?), pool/terrace/parking, own-use weeks and when, maximum stay per tenant, self-managed or managed.
+1. Ask: municipality and area, typology (T0/T1/T2/T3/T3+ townhouse or villa), max guests (sofa bed?), pool/terrace/parking, own-use weeks and when, maximum stay per tenant, self-managed or managed.
 2. Start from the benchmark month table for the closest typology; adjust:
    - Sofa bed / extra guests: higher nightly price, mainly in summer.
    - Own use: subtract the months/weeks the owner blocks (July–August weeks weigh far more than winter weeks).

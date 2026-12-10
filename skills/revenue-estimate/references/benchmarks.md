@@ -23,3 +23,32 @@ Notes
 - The T1 has no sofa bed (2 guests); a sofa bed (4 guests) typically raises summer revenue.
 - Winter months include long stays of 1–3 months.
 - Four summer weeks of own use cost roughly €7,500 of revenue on a T2; four winter weeks roughly €2,000.
+
+
+## T3 apartments and T3+ townhouse with pool (2026)
+
+Also actual, realised results (not projections) of professionally managed properties in Albufeira, listed on Airbnb, **rounded to the nearest €50**. Figures are gross booking revenue per month as recorded; the apartments are deliberately not named.
+
+- **T3 apartment**: average of three comparable 3-bedroom apartments (up to 6–7 guests).
+- **T3+ townhouse with private pool**: one townhouse (4 bedrooms, up to 8–9 guests).
+
+| Month | T3 apartment (average of 3) | T3+ townhouse with pool |
+|---|---|---|
+| January | €350 | €0 |
+| February | €300 | €0 |
+| March | €1,250 | €300 |
+| April | €1,400 | €0 |
+| May | €2,250 | €6,150 |
+| June | €5,300 | €8,950 |
+| July | €9,350 | €16,650 |
+| August | €9,750 | €18,900 |
+| September | €1,800 | €12,000 |
+| October | €1,650 | €6,900 |
+| November | €300 | €350 |
+| December | €100 | €2,100 |
+| **Year** | **≈ €33,800** | **≈ €72,300** |
+
+Notes
+- Includes some low-priced stays by friends/family and long winter stays (1–3 months), as happens in real life; pure holiday letting can be somewhat higher in winter and lower in occupancy.
+- The townhouse earns roughly 2× a T3 apartment, almost half of it in July–August.
+- December figures are bookings known on 10 December 2026.
